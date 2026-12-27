@@ -1,0 +1,8 @@
+{
+  "name": "Remix Avengers Rush: Rift Protocol",
+  "description": "A cinematic 3D cosmic boss-battle action RPG featuring Iron Man, Thor, and Captain America against Loki, Ultron, Thanos, and Doctor Doom with Vision.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
